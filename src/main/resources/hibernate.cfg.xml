@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<hibernate-configuration>
+	<session-factory>
+	
+		<!--database configuration-->
+		<property name="connection.driver_class">com.mysql.cj.jdbc.Driver</property>
+		<property name= "connection.url">jdbc:mysql://localhost:3306/hibertodolist?createDatabaseIfNotExist=true</property>
+		<property name= "connection.username">root</property>
+		<property name= "connection.password">root</property>
+		<!--  <property name= "dialect">org.hibernate.dialect.MySQLDilect8</property>-->
+		
+		
+		<!-- hibernate configuration -->
+		<property name="hibernate.dialect">org.hibernate.dialect.MySQL8Dialect</property>
+		<property name= "hbm2ddl.auto">update</property>
+		
+		<property name= "show_sql">true</property>
+		<property name= "format_sql">true</property>
+		
+		<!-- mapping resource -->
+		<mapping class="com.entities.Note"/>
+		
+		
+	
+	</session-factory>
+</hibernate-configuration>
